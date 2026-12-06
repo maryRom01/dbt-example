@@ -5,7 +5,7 @@ version: "3.0.0"
 require-dbt-version: ">=2.0.0"
 
 dbt-cloud:
-  project-id: 275557 # Put your project id here
+  project-id: 70506183184289  # https://xo952.us1.dbt.com/explore/70506183180654/projects/70506183184289/environments/production/
 
 profile: default # Put your profile here
 
