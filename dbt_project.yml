@@ -25,8 +25,8 @@ seeds:
   jaffle_shop:
     +catalog: workspace
     +schema: raw
-    jaffle-data:
-      +enabled: "{{ var('load_source_data', false) }}"
+    # jaffle-data:
+    # +enabled: "{{ var('load_source_data', false) }}"
 
 models:
   jaffle_shop:
