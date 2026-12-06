@@ -23,7 +23,7 @@ clean-targets:
 
 seeds:
   jaffle_shop:
-    +database: workspace
+    +catalog: workspace
     +schema: raw
     jaffle-data:
       +enabled: "{{ var('load_source_data', false) }}"
